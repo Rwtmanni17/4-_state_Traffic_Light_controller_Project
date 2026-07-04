@@ -28,7 +28,7 @@
 ## 🖥 RTL Schematic
 
 <p align="center">
-<img src="images/rtl_schematic.png" width="900">
+<img src="images/schematic design.png" width="900">
 </p>
 
 ---
